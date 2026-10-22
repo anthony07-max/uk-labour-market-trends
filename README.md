@@ -23,7 +23,7 @@ Author: Anthony Adusei-Poku ([@anthony07-max](https://github.com/anthony07-max))
    still 0.8 points above pre-pandemic. For scale, the post-financial-crisis peak was 8.5% (Sep-Nov 2011).
 2. **The employment rate has never recovered its pre-pandemic record.** It is 75.3% against 76.5%, more than six years on.
    Most of the gap was first driven by rising **economic inactivity**, which peaked at 22.2% in mid-2022 (long-term sickness,
-   early retirement, students). Inactivity has since fallen back to 20.9%, and the remaining shortfall is now mostly higher unemployment.
+   early retirement, students). Inactivity has since fallen back to 20.9% (+0.6 points on pre-COVID), so the remaining shortfall is now split between higher inactivity and higher unemployment (+0.8 points).
 3. **The vacancy boom has fully unwound.** Vacancies fell from 808k to 343k in the first lockdown, then rose to a record
    **1.29m** (Apr-Jun 2022). They are now 691k, 14% below pre-COVID.
 4. **Beveridge curve:** in 2022 the UK briefly had **more vacancies than unemployed people** (1.02 vacancies per unemployed
